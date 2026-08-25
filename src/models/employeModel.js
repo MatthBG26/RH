@@ -7,6 +7,7 @@ const EmployeModel = {
               e.role, e.actif, d.nom AS departement, e.manager_id
        FROM employe e
        LEFT JOIN departement d ON e.departement_id = d.id
+       WHERE e.actif = true
        ORDER BY e.nom, e.prenom`
     );
     return rows;

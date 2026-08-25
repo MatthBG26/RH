@@ -1,0 +1,310 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #F5F4EF;
+  color: #1E2430;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.topbar {
+  background: #1F3A34;
+  color: #F5F4EF;
+  padding: 18px 32px;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.topbar-brand {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.topbar-tag {
+  font-size: 13px;
+  color: #A9C4BB;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  margin: 0 0 4px 0;
+  font-size: 26px;
+}
+
+.subtitle {
+  margin: 0;
+  color: #6B7280;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #1F6F5C;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #185848;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #4B5563;
+  border: 1px solid #D1D5DB;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: #1F6F5C;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 4px 8px;
+}
+
+.btn-link.btn-danger {
+  color: #B4463A;
+}
+
+.alert {
+  background: #FBEAE8;
+  color: #8A2E22;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.table th {
+  text-align: left;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6B7280;
+  padding: 12px 16px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #F0F0EE;
+  font-size: 14px;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.actions {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.badge {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.badge-employe {
+  background: #E5EEEB;
+  color: #1F6F5C;
+}
+
+.badge-manager {
+  background: #FCEFDA;
+  color: #A5620A;
+}
+
+.badge-rh {
+  background: #E9E4F5;
+  color: #5B3E9E;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6B7280;
+  padding: 48px 0;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal {
+  background: white;
+  border-radius: 10px;
+  padding: 28px;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal h2 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+}
+
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row label {
+  flex: 1;
+}
+
+.modal label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.modal input,
+.modal select {
+  padding: 9px 12px;
+  border: 1px solid #D1D5DB;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.topbar-nav {
+  margin-left: auto;
+  display: flex;
+  gap: 4px;
+}
+
+.nav-link {
+  background: transparent;
+  border: none;
+  color: #A9C4BB;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  background: rgba(255,255,255,0.08);
+  color: #F5F4EF;
+}
+
+.nav-link.active {
+  background: rgba(255,255,255,0.15);
+  color: #F5F4EF;
+  font-weight: 600;
+}
+
+.alert-info {
+  background: #E5EEEB;
+  color: #1F6F5C;
+}
+
+.badge-statut-en_attente {
+  background: #FCEFDA;
+  color: #A5620A;
+}
+
+.badge-statut-valide {
+  background: #E5EEEB;
+  color: #1F6F5C;
+}
+
+.badge-statut-refuse {
+  background: #FBEAE8;
+  color: #8A2E22;
+}
+
+.btn-primary:disabled {
+  background: #B0B8B4;
+  cursor: not-allowed;
+}
+
+.apercu-paie {
+  background: #F5F4EF;
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.apercu-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #4B5563;
+}
+
+.apercu-row.apercu-net {
+  border-top: 1px solid #D1D5DB;
+  margin-top: 4px;
+  padding-top: 8px;
+  font-weight: 700;
+  color: #1F6F5C;
+  font-size: 16px;
+}
